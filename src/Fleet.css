@@ -1,0 +1,19 @@
+.fleet-container{
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+button, .book-btn, .learn-btn {
+  pointer-events: auto !important;
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+  
+}
+.services-grid {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
